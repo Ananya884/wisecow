@@ -72,3 +72,33 @@ docker run --rm -v "${PWD}:/work" -w /work debian:bookworm-slim bash -c "apt-get
 
 - The Wisecow app uses a very simple server that handles one connection at a time. It is fine for this task, but a real app would use a proper web server.
 - For production, I would use an Ingress or Gateway with cert-manager and a trusted certificate instead of a self-signed one.
+
+## Screenshots
+
+**Docker container running locally**
+
+![docker](screenshots/01-docker-run.png)
+
+**Pods and Service on Kubernetes**
+
+![pods](screenshots/02-kubectl-pods.png)
+
+**App served by Kubernetes**
+
+![k8s](screenshots/03-k8s-cow.png)
+
+**HTTPS (TLS) in the browser**
+
+![https](screenshots/04-https-browser.png)
+
+**HTTPS handshake with curl**
+
+![curl](screenshots/05-https-curl.png)
+
+**CI/CD pipeline passed**
+
+![pipeline](screenshots/06-pipeline-green.png)
+
+**Pipeline test over HTTPS**
+
+![pipeline test](screenshots/07-pipeline-https-test.png)
